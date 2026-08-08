@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhabani Unisex Salon | Trendy Beauty & Hair Salon Connaught Place New Delhi</title>
+    <meta name="description" content="Bhabani Unisex Salon by Sanjay Sharma in Connaught Place, New Delhi. Top-rated Bridal Makeup, Trendy Hair Styling, Hair Spa & Glowing Facials. Call +91 98110 00001.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        peach: {
+                            50: '#FFF7ED',
+                            100: '#FFEDD5',
+                            200: '#FED7AA',
+                            300: '#FDBA74',
+                            400: '#FB923C',
+                            500: '#F97316',
+                            600: '#EA580C',
+                            700: '#C2410C',
+                        },
+                        coral: {
+                            500: '#FF6B6B',
+                            600: '#EE5253'
+                        },
+                        warmbg: '#FFFDF9'
+                    },
+                    fontFamily: {
+                        heading: ['Syne', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-peach-gradient {
+            background: linear-gradient(135deg, #F97316 0%, #EE5253 50%, #DB2777 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-peach-gradient {
+            background: linear-gradient(135deg, #F97316 0%, #EE5253 100%);
+        }
+        .bg-peach-soft {
+            background: radial-gradient(circle at top right, #FFEDD5 0%, #FFFDF9 50%, #FFF7ED 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px -10px rgba(249, 115, 22, 0.15);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-warmbg antialiased selection:bg-peach-200 selection:text-peach-900 pb-20 md:pb-0">
+
+    <!-- Top Announcement Ribbon -->
+    <div class="bg-peach-gradient text-white text-xs md:text-sm py-2.5 px-4 text-center font-bold tracking-wide flex justify-center items-center gap-2 shadow-sm">
+        <span>🔥 CP's #1 Trending Salon | Get 15% Instant Discount on Your First Visit!</span>
+        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I%20want%20to%20claim%20the%2015%25%20discount%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="bg-white text-peach-700 px-3 py-0.5 rounded-full text-xs hover:bg-peach-100 transition">Claim Now &rarr;</a>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-peach-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-peach-gradient text-white flex items-center justify-center font-heading font-extrabold text-2xl shadow-md">
+                    B
+                </div>
+                <div>
+                    <span class="font-heading font-extrabold text-2xl text-gray-900 tracking-tight block leading-none">BHABANI</span>
+                    <span class="text-[10px] font-bold tracking-widest text-peach-600 uppercase block mt-1">UNISEX SALON &bull; CONNAUGHT PLACE</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 font-bold text-xs uppercase tracking-wider text-gray-700">
+                <a href="#services" class="hover:text-peach-600 transition">Services</a>
+                <a href="#why-us" class="hover:text-peach-600 transition">Why Us</a>
+                <a href="#about" class="hover:text-peach-600 transition">About Sanjay</a>
+                <a href="#testimonials" class="hover:text-peach-600 transition">Reviews</a>
+                <a href="#contact" class="hover:text-peach-600 transition">Contact</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="hidden lg:flex items-center gap-3">
+                <a href="tel:+919811000001" class="flex items-center gap-2 px-4 py-2.5 rounded-2xl border-2 border-peach-200 text-peach-700 font-bold text-xs hover:bg-peach-50 transition">
+                    <i class="fa-solid fa-phone text-peach-600"></i>
+                    <span>+91 98110 00001</span>
+                </a>
+                <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'd%20like%20to%20book%20an%20appointment%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-peach-gradient text-white font-bold text-xs shadow-md hover:opacity-95 transition transform hover:scale-[1.02]">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>WhatsApp Book</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button onclick="toggleMobileMenu()" class="md:hidden text-gray-800 p-2 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-peach-100 px-6 py-5 space-y-4">
+            <a href="#services" onclick="toggleMobileMenu()" class="block font-bold text-gray-800 hover:text-peach-600">Our Services</a>
+            <a href="#why-us" onclick="toggleMobileMenu()" class="block font-bold text-gray-800 hover:text-peach-600">Why Choose Us</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block font-bold text-gray-800 hover:text-peach-600">About Sanjay Sharma</a>
+            <a href="#testimonials" onclick="toggleMobileMenu()" class="block font-bold text-gray-800 hover:text-peach-600">Client Reviews</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block font-bold text-gray-800 hover:text-peach-600">Contact & Map</a>
+            <div class="pt-3 border-t border-peach-100 flex flex-col gap-3">
+                <a href="tel:+919811000001" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-peach-50 font-bold text-peach-700 text-sm">
+                    <i class="fa-solid fa-phone"></i> Call (+91 98110 00001)
+                </a>
+                <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'd%20like%20to%20book%20an%20appointment%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-green-600 text-white font-bold text-sm shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Book on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 1️⃣ HERO SECTION -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 bg-peach-soft overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Text -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-peach-200 text-peach-700 font-bold text-xs uppercase tracking-wider shadow-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-peach-500 animate-pulse"></span>
+                        <i class="fa-solid fa-location-dot text-peach-600"></i>
+                        <span>Connaught Place, New Delhi &bull; Open 9 AM – 8 PM</span>
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight leading-[1.15]">
+                        Transform Your Look with <span class="text-peach-gradient">New Delhi's Most Loved Salon</span>
+                    </h1>
+
+                    <p class="text-gray-600 text-base sm:text-lg font-medium max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Step into confidence! From radiant bridal makeup to trendy haircuts, keratin hair spas & glowing facials by owner <strong class="text-gray-900 font-bold">Sanjay Sharma</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 py-2 text-xs font-bold text-gray-700">
+                        <span class="px-3 py-1.5 rounded-xl bg-white border border-peach-200">⭐ 4.9 Rating (1200+ Reviews)</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-white border border-peach-200">✂️ 5+ Years Salon Experience</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-white border border-peach-200">✨ 100% Hygienic & Sanitized</span>
+                    </div>
+
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'd%20like%20to%20book%20an%20appointment%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-peach-gradient text-white font-extrabold text-base shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Book on WhatsApp</span>
+                        </a>
+
+                        <a href="tel:+919811000001" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white border-2 border-peach-300 text-gray-800 font-extrabold text-base hover:bg-peach-50 transition flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-phone text-peach-600 text-lg"></i>
+                            <span>Call: +91 98110 00001</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Visual -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=80" alt="Bhabani Unisex Salon Hair Styling" class="w-full h-[450px] sm:h-[500px] object-cover">
+                        </div>
+
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-peach-100 flex items-center gap-3">
+                            <div class="w-12 h-12 rounded-xl bg-peach-100 text-peach-600 flex items-center justify-center text-xl font-bold">
+                                💄
+                            </div>
+                            <div>
+                                <p class="text-xs font-extrabold text-gray-900">Bridal & Hair Specialist</p>
+                                <p class="text-[11px] text-gray-500">Connaught Place Studio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 2️⃣ SERVICES SECTION -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-peach-600 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-peach-100 inline-block">Popular Treatments</span>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900">
+                    Our Core Beauty Services
+                </h2>
+                <p class="text-gray-600 text-base">
+                    Discover personalized grooming, hair makeovers, and skin therapies designed to make you look and feel your absolute best.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Service 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-peach-100 card-shadow flex flex-col justify-between group">
+                    <div>
+                        <div class="relative overflow-hidden h-64">
+                            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="Bridal Makeup Bhabani Salon" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-4 right-4 bg-peach-gradient text-white text-xs font-bold px-3 py-1 rounded-full shadow">Bridal Special</span>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-3">
+                            <h3 class="font-heading text-2xl font-extrabold text-gray-900">Bridal Makeup & Styling</h3>
+                            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                                Complete Royal HD & Airbrush Bridal Packages. Includes trial consultations, hair styling, skin prep, and draping.
+                            </p>
+                            <ul class="pt-2 space-y-2 text-xs font-semibold text-gray-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Premium International Makeup</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> HD & Airbrush Options</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Free Trial Consultation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0">
+                        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'm%20interested%20in%20Bridal%20Makeup%20Packages." target="_blank" class="w-full py-3.5 rounded-xl bg-peach-50 hover:bg-peach-gradient hover:text-white text-peach-700 font-bold text-sm transition text-center flex items-center justify-center gap-2 border border-peach-200">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Inquire Bridal Rates</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-peach-100 card-shadow flex flex-col justify-between group">
+                    <div>
+                        <div class="relative overflow-hidden h-64">
+                            <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80" alt="Hair Styling Bhabani Salon" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-4 right-4 bg-peach-gradient text-white text-xs font-bold px-3 py-1 rounded-full shadow">Most Popular</span>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-3">
+                            <h3 class="font-heading text-2xl font-extrabold text-gray-900">Hair Styling & Hair Spa</h3>
+                            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                                Professional haircuts, Keratin smoothening, Botoplex treatment, and deep scalp nourishing spa therapies.
+                            </p>
+                            <ul class="pt-2 space-y-2 text-xs font-semibold text-gray-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Keratin & Hair Smoothening</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Global Highlights & Hair Color</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Argan Oil Hair Spa</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0">
+                        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I%20want%20to%20book%20a%20Hair%20Spa%20or%20Haircut." target="_blank" class="w-full py-3.5 rounded-xl bg-peach-50 hover:bg-peach-gradient hover:text-white text-peach-700 font-bold text-sm transition text-center flex items-center justify-center gap-2 border border-peach-200">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Book Hair Spa</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-peach-100 card-shadow flex flex-col justify-between group">
+                    <div>
+                        <div class="relative overflow-hidden h-64">
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Facial Skin Care Bhabani Salon" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-4 right-4 bg-peach-gradient text-white text-xs font-bold px-3 py-1 rounded-full shadow">Glow Care</span>
+                        </div>
+                        <div class="p-6 sm:p-8 space-y-3">
+                            <h3 class="font-heading text-2xl font-extrabold text-gray-900">Facial & Skin Care</h3>
+                            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                                HydraFacial, Gold Glow treatments, D-Tan skin brightening, and pimple repair facials for radiant skin.
+                            </p>
+                            <ul class="pt-2 space-y-2 text-xs font-semibold text-gray-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Advanced HydraFacial & Gold Glow</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Anti-Tan D-Tan Cleanups</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-peach-600"></i> Deep Pores Cleansing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0">
+                        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'm%20looking%20to%20book%20a%20Skin%20Treatment." target="_blank" class="w-full py-3.5 rounded-xl bg-peach-50 hover:bg-peach-gradient hover:text-white text-peach-700 font-bold text-sm transition text-center flex items-center justify-center gap-2 border border-peach-200">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Book Skin Care</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 3️⃣ WHY CHOOSE US -->
+    <section id="why-us" class="py-20 bg-peach-soft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-peach-600 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-peach-100 inline-block">The Bhabani Advantage</span>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900">
+                    Why Local Clients Love Us
+                </h2>
+                <p class="text-gray-600 text-base">
+                    We combine skilled expertise with high hygiene standards and genuine local care in Connaught Place.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 text-center space-y-4 shadow-sm hover:shadow-xl transition">
+                    <div class="w-16 h-16 rounded-2xl bg-peach-100 text-peach-600 flex items-center justify-center text-2xl mx-auto">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900">Experienced Staff</h3>
+                    <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                        Led by owner Sanjay Sharma with over 5+ years of beauty mastery.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 text-center space-y-4 shadow-sm hover:shadow-xl transition">
+                    <div class="w-16 h-16 rounded-2xl bg-peach-100 text-peach-600 flex items-center justify-center text-2xl mx-auto">
+                        <i class="fa-solid fa-pump-soap"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900">Hygienic Setup</h3>
+                    <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                        Clean tools, single-use capes, and thoroughly disinfected stations.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 text-center space-y-4 shadow-sm hover:shadow-xl transition">
+                    <div class="w-16 h-16 rounded-2xl bg-peach-100 text-peach-600 flex items-center justify-center text-2xl mx-auto">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900">Affordable Pricing</h3>
+                    <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                        Honest rates with zero hidden charges. Top quality within your budget.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 text-center space-y-4 shadow-sm hover:shadow-xl transition">
+                    <div class="w-16 h-16 rounded-2xl bg-peach-100 text-peach-600 flex items-center justify-center text-2xl mx-auto">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900">Quick Service</h3>
+                    <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+                        Fast WhatsApp booking with zero unnecessary queue wait time.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 4️⃣ ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 relative">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-peach-100">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80" alt="Sanjay Sharma Bhabani Salon" class="w-full h-[450px] object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-peach-gradient text-white p-6 rounded-3xl shadow-xl font-bold hidden sm:block">
+                        <p class="font-heading text-4xl">5+ Yrs</p>
+                        <p class="text-xs uppercase tracking-wider text-peach-100">Trusted Salon in CP</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-peach-600 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-peach-100 inline-block">About Bhabani Unisex Salon</span>
+                    
+                    <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
+                        Connaught Place’s Trusted Name in Beauty & Styling
+                    </h2>
+
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed font-normal">
+                        Founded by <strong class="text-gray-900 font-bold">Sanjay Sharma</strong>, Bhabani Unisex Salon has been transforming client looks for over 5+ years. 
+                    </p>
+
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We specialize in customized bridal packages, modern hair cuts, keratin hair spas, and rejuvenating skin care treatments. Our goal is simple: deliver high quality salon services in a friendly, comfortable setting.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs font-bold text-gray-800">
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-peach-50 border border-peach-200">
+                            <i class="fa-solid fa-check text-peach-600 text-base"></i>
+                            <span>Unisex Salon for Men & Women</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-peach-50 border border-peach-200">
+                            <i class="fa-solid fa-check text-peach-600 text-base"></i>
+                            <span>Prime Connaught Place Location</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-peach-50 border border-peach-200">
+                            <i class="fa-solid fa-check text-peach-600 text-base"></i>
+                            <span>Certified Makeup & Styling Team</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-peach-50 border border-peach-200">
+                            <i class="fa-solid fa-check text-peach-600 text-base"></i>
+                            <span>Personalized Care by Sanjay</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <p class="font-heading text-xl font-bold text-gray-900">Sanjay Sharma</p>
+                            <p class="text-xs text-gray-500">Salon Owner & Head Stylist</p>
+                        </div>
+                        <a href="tel:+919811000001" class="text-peach-600 font-bold text-xs uppercase tracking-wider hover:underline">
+                            Call Sanjay Directly &rarr;
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 5️⃣ TESTIMONIALS SECTION -->
+    <section id="testimonials" class="py-20 bg-peach-soft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-peach-600 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-peach-100 inline-block">Client Reviews</span>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900">
+                    What Our Clients Say
+                </h2>
+                <p class="text-gray-600 text-base">
+                    Real feedback from our regular customers in New Delhi.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 card-shadow space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-xs sm:text-sm leading-relaxed italic">
+                            "Sanjay Sharma did my sister's bridal makeup in Connaught Place. The HD finish stayed smooth all night. Very attentive staff!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-peach-100">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Pooja Sharma Client" class="w-12 h-12 rounded-full object-cover border-2 border-peach-300">
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Pooja Sharma</h4>
+                            <p class="text-[11px] text-gray-500">Bridal Client &bull; Connaught Place</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 card-shadow space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-xs sm:text-sm leading-relaxed italic">
+                            "Got Keratin hair smoothening done here. My hair feels so smooth and healthy now. Affordable prices and very hygienic environment."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-peach-100">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Ananya Roy Client" class="w-12 h-12 rounded-full object-cover border-2 border-peach-300">
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Ananya Roy</h4>
+                            <p class="text-[11px] text-gray-500">Hair Spa Client &bull; Delhi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-peach-100 card-shadow space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-xs sm:text-sm leading-relaxed italic">
+                            "HydraFacial treatment here gave instant glow before my function. Sanjay Sharma and his team deliver top-tier service!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-peach-100">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="Neha Verma Client" class="w-12 h-12 rounded-full object-cover border-2 border-peach-300">
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Neha Verma</h4>
+                            <p class="text-[11px] text-gray-500">Skin Care Client &bull; New Delhi</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 6️⃣ STRONG CTA SECTION -->
+    <section class="py-16 bg-peach-gradient text-white text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <span class="bg-white/20 text-white text-xs px-4 py-1.5 rounded-full font-bold uppercase tracking-widest inline-block">
+                ⚡ Book Your Slot Today
+            </span>
+
+            <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                Ready for a Fresh Beauty Upgrade?
+            </h2>
+
+            <p class="text-orange-100 text-base max-w-xl mx-auto">
+                Schedule your visit to Bhabani Unisex Salon today and claim 15% OFF on your first treatment!
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I%20want%20to%20book%20an%20appointment%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-peach-800 font-extrabold text-base shadow-xl hover:bg-orange-50 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-green-600 text-2xl"></i>
+                    <span>Book on WhatsApp Now</span>
+                </a>
+                
+                <a href="tel:+919811000001" class="w-full sm:w-auto px-10 py-5 rounded-2xl border-2 border-white/40 text-white font-extrabold text-base hover:bg-white/10 transition flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-phone text-lg"></i>
+                    <span>Call +91 98110 00001</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 7️⃣ CONTACT & LOCATION SECTION -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-peach-600 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-peach-100 inline-block">Contact Us</span>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900">
+                    Find Us in Connaught Place
+                </h2>
+                <p class="text-gray-600 text-base">
+                    Visit us or book an appointment in advance.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <div class="lg:col-span-6 space-y-8">
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-6 rounded-2xl bg-peach-soft border border-peach-100 space-y-2">
+                            <i class="fa-solid fa-location-dot text-peach-600 text-2xl"></i>
+                            <h4 class="font-bold text-gray-900">Location Address</h4>
+                            <p class="text-gray-600 text-xs">
+                                Bhabani Unisex Salon, Connaught Place, New Delhi - 110001
+                            </p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-peach-soft border border-peach-100 space-y-2">
+                            <i class="fa-solid fa-clock text-peach-600 text-2xl"></i>
+                            <h4 class="font-bold text-gray-900">Salon Hours</h4>
+                            <p class="text-gray-600 text-xs">
+                                Mon – Sun: 9:00 AM – 8:00 PM
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-peach-50 border border-peach-200 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-peach-600 font-bold uppercase tracking-wider">Owner</p>
+                            <p class="font-heading text-xl font-bold text-gray-900">Sanjay Sharma</p>
+                            <p class="text-xs text-gray-600">+91 98110 00001</p>
+                        </div>
+                        <a href="tel:+919811000001" class="px-5 py-2.5 rounded-xl bg-peach-gradient text-white font-bold text-xs shadow hover:opacity-90 transition flex items-center gap-2">
+                            <i class="fa-solid fa-phone"></i> Call Direct
+                        </a>
+                    </div>
+
+                    <form onsubmit="handlePeachForm(event)" class="p-6 sm:p-8 rounded-3xl border border-peach-200 bg-white card-shadow space-y-4">
+                        <h3 class="font-heading text-2xl font-bold text-gray-900">Book Your Appointment</h3>
+                        
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Your Name</label>
+                            <input type="text" id="p-name" required placeholder="Pooja Sharma" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-peach-500 outline-none text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Phone Number</label>
+                                <input type="tel" id="p-phone" required placeholder="+91 98110 00001" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-peach-500 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Service</label>
+                                <select id="p-service" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-peach-500 outline-none text-sm bg-white">
+                                    <option value="Bridal Makeup">Bridal Makeup</option>
+                                    <option value="Hair Styling & Spa">Hair Styling & Spa</option>
+                                    <option value="Facial & Skin Care">Facial & Skin Care</option>
+                                    <option value="General Salon Visit">General Salon Visit</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Date & Time</label>
+                            <input type="text" id="p-time" placeholder="Tomorrow at 2:00 PM" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-peach-500 outline-none text-sm">
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-peach-gradient text-white font-bold text-sm shadow hover:opacity-95 transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Send Booking to WhatsApp</span>
+                        </button>
+                    </form>
+
+                </div>
+
+                <div class="lg:col-span-6 h-full min-h-[450px]">
+                    <div class="w-full h-full rounded-3xl overflow-hidden shadow-xl border-4 border-white min-h-[480px]">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14008.114798627055!2d77.21193895!3d28.6314512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0xc15668faee1f52d0!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi%20110001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 480px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Bhabani Unisex Salon Map Connaught Place">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 8️⃣ FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-gray-800">
+                
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-peach-gradient text-white flex items-center justify-center font-heading font-extrabold text-xl">
+                            B
+                        </div>
+                        <span class="font-heading font-bold text-xl text-white">BHABANI SALON</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Bhabani Unisex Salon in Connaught Place, New Delhi. Owner: Sanjay Sharma. Premier Bridal Makeup, Hair Care & Skin Treatments.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#services" class="hover:text-peach-400 transition">Bridal Makeup</a></li>
+                        <li><a href="#services" class="hover:text-peach-400 transition">Hair Styling & Spa</a></li>
+                        <li><a href="#services" class="hover:text-peach-400 transition">Facial & Skin Care</a></li>
+                        <li><a href="#about" class="hover:text-peach-400 transition">About Sanjay Sharma</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-4">Salon Hours</h4>
+                    <ul class="space-y-2 text-xs text-gray-400">
+                        <li class="flex justify-between"><span>Mon – Sun:</span> <span class="text-white font-semibold">9:00 AM – 8:00 PM</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-peach-500 mt-0.5"></i>
+                            <span>Connaught Place, New Delhi 110001</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-peach-500"></i>
+                            <a href="tel:+919811000001" class="hover:text-white transition">+91 98110 00001</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-user-check text-peach-500"></i>
+                            <span>Owner: Sanjay Sharma</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>&copy; 2026 Bhabani Unisex Salon. All Rights Reserved.</p>
+                <p>Owner: <strong class="text-gray-300">Sanjay Sharma</strong> | Connaught Place, New Delhi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Quick Bar -->
+    <div class="fixed bottom-4 left-4 right-4 z-40 md:hidden flex gap-3">
+        <a href="tel:+919811000001" class="flex-1 py-3.5 px-4 rounded-2xl bg-white border-2 border-peach-500 text-peach-700 font-bold text-xs flex items-center justify-center gap-2 shadow-2xl">
+            <i class="fa-solid fa-phone text-sm"></i>
+            <span>Call</span>
+        </a>
+        <a href="https://wa.me/919811000001?text=Hi%20Sanjay%20Sharma,%20I'd%20like%20to%20book%20an%20appointment%20at%20Bhabani%20Unisex%20Salon." target="_blank" class="flex-1 py-3.5 px-4 rounded-2xl bg-green-600 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-2xl">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        function handlePeachForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('p-name').value;
+            const phone = document.getElementById('p-phone').value;
+            const service = document.getElementById('p-service').value;
+            const time = document.getElementById('p-time').value;
+
+            const text = `Hi Sanjay Sharma, I want to book an appointment at Bhabani Unisex Salon:\n- Name: ${name}\n- Phone: ${phone}\n- Service: ${service}\n- Preferred Time: ${time}`;
+            window.open(`https://wa.me/919811000001?text=${encodeURIComponent(text)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
